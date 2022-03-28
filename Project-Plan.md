@@ -8,17 +8,33 @@ The data used in this report are sourced from "Multi-omics Reveals the Lifestyle
 Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), where the genome assembly data consists of long read DNA acquired and short read RNA is used for expression analysis. Most algorithms are run in UPPMAX and consists of following steps:
 
 ### Genome assembly:
-1. Genome assembler & read quality controll: Canu
+1. Genome assembler & read quality controll: Canu (Estimated run time: 11,5 h)
 > Assembler designed for long reads, has a process of three steps: correction, trimming and assembly.
-3. Assembly evalutation: Performed on Quast or MUMmerplot. 
+3. Assembly evalutation: Performed on Quast or MUMmerplot. (Estimated run time: < 30 min)
 > MUMmerplot is mainly used for genome comparison. While Quast evaluates the assembled genome quality with or without a reference genome. Quast is applicable for comparisons between genomes as well.  
-4. Functional annotation: Prokka or eggNOGmapper
-> Prokka provides whole genome annotation and supports prokaryotic genomes.
-5. Aligner: BWA
+4. Functional annotation: Prokka or eggNOG-mapper (Estimated run time, Prokka: < 5 min, eggNOG-mapper: 1 h)
+> Prokka provides whole genome annotation and supports prokaryotic genomes. eggNOG-mapper is another fast annotation tool. 
 6. Synteny comparison: BLAST
 
 ### Differential expression and transcriptomics analysis:
-1. Trimmomatic
+1. Trimmomatic (Estimated run time: 15 min per file)
 > A tool for trimming Illumina reads to enchance its quality. 
+2. Aligner: BWA (Estimated run time: 5 h)
+> For mapping divergent sequences against reference genome. 
+3. Differential expression: HTSeq (Estimated run time: 8h)
+> Tool for analysising high throughput sequencing data. 
 
+## Planning
+In order to finnish the analysis in time, a major focal point will be analysis with lenghty run time, Canu, BWA and HTSeq. 
+* Genome assembly and annotation to be done before the 19th of April
+* Comparative genomics to be done before the 27th of April
+* RNA mapping to be done before 11th of May. 
 
+## Data management
+I will use Github as file management and documentation, also utilising their project board to keep track of my progress. A folder system and important features in my Project organisation will be listed here:
+* Metadata will be stored using some spreadsheets tool (google sheets, excel etc.)
+* Raw data files will be stored in a separate folder and will not be manipulated. Data and code will be separated.
+* Informative names will be applied to files and folders. 
+* README files describing codes used in the analysis on GitHub.
+* Wiki pages, discussing results on GitHub.
+* Project board for organisational purposes, on GitHub. 
