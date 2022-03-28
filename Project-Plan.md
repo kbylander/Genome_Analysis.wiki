@@ -38,3 +38,8 @@ I will use Github as file management and documentation, also utilising their pro
 * README files describing codes used in the analysis on GitHub.
 * Wiki pages, discussing results on GitHub.
 * Project board for organisational purposes, on GitHub. 
+
+## Reference list
+* Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
+* Wang X, Liao R, Zhao H, Hong M, Huang X, Peng H, Wen W, Qin W, Qiu G, Huang C, Wang J. 2018. Synergetic effect of pyrite on strengthening bornite bioleaching by Leptospirillum ferriphilum. Hydrometallurgy 176: 9–16.
+
