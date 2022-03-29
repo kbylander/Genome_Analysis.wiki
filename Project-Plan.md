@@ -1,7 +1,7 @@
 # Project plan
 This project is aiming to create a de novo assembly and annotation of functional genes. Further exploration of the differential expression and transcriptomics of _Leptospirillum ferriphilum_ in two separate conditions will be performed if possible.
 
-_L. ferriphilum_ is a common contender for bioleaching of low grade copper, often from Chalcopyrite. Which increases in importance since high grade ores are less prominent and more enviromental options are sought after (Wang et al. 2018). However methods to perform bioleaching are yet to be fully explored, due to, for example, lack of high quality genome assemblies of species of interest, such as _L. ferriphilum_.
+_L. ferriphilum_ is a common contender for bioleaching of low grade copper, often from Chalcopyrite. Which increases in importance since high grade ores are less prominent and more enviromental options are sought after (Wang et al. 2018). However methods to perform bioleaching are yet to be fully explored, due to, for example, lack of high quality genome assemblies of species of interest, such as _L. ferriphilum_ (Christel et al. 2017).
 
 ***
 
