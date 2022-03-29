@@ -3,6 +3,8 @@ This project is aiming to create a de novo assembly and annotation of functional
 
 _L. ferriphilum_ is a common contender for bioleaching of low grade copper, often from Chalcopyrite. Which increases in importance since high grade ores are less prominent and more enviromental options are sought after (Wang et al. 2018). However methods to perform bioleaching are yet to be fully explored, due to, for example, lack of high quality genome assemblies of species of interest, such as _L. ferriphilum_.
 
+***
+
 ## Method of analysis
 The data used in this report are sourced from "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-
 Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), where the genome assembly data consists of long read DNA acquired and short read RNA is used for expression analysis. Most algorithms are run in UPPMAX and consists of following steps:
@@ -24,11 +26,15 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 3. Differential expression: HTSeq (Estimated run time: 8h)
 > Tool for analysising high throughput sequencing data. 
 
+***
+
 ## Planning
 In order to finnish the analysis in time, a major focal point will be analysis with lenghty run time, Canu, BWA and HTSeq. 
 * Genome assembly and annotation to be done before the 19th of April
 * Comparative genomics to be done before the 27th of April
 * RNA mapping to be done before 11th of May. 
+
+***
 
 ## Data management
 I will use Github as file management and documentation, also utilising their project board to keep track of my progress. A folder system and important features in my Project organisation will be listed here:
@@ -39,7 +45,11 @@ I will use Github as file management and documentation, also utilising their pro
 * Wiki pages, discussing results on GitHub.
 * Project board for organisational purposes, on GitHub. 
 
+***
+
 ## Reference list
 * Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
 * Wang X, Liao R, Zhao H, Hong M, Huang X, Peng H, Wen W, Qin W, Qiu G, Huang C, Wang J. 2018. Synergetic effect of pyrite on strengthening bornite bioleaching by Leptospirillum ferriphilum. Hydrometallurgy 176: 9–16.
+
+***
 
