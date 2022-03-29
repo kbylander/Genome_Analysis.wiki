@@ -11,20 +11,22 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 
 ### Genome assembly:
 1. Genome assembler & read quality controll: Canu (Estimated run time: 11,5 h)
-> Assembler designed for long reads, has a process of three steps: correction, trimming and assembly.
+> Assembler designed for long reads, has a process of three steps: correction, trimming and assembly. Outputs a fasta file. 
 3. Assembly evalutation: Performed on Quast or MUMmerplot. (Estimated run time: < 30 min)
-> MUMmerplot is mainly used for genome comparison. While Quast evaluates the assembled genome quality with or without a reference genome. Quast is applicable for comparisons between genomes as well.  
-4. Functional annotation: Prokka or eggNOG-mapper (Estimated run time, Prokka: < 5 min, eggNOG-mapper: 1 h)
-> Prokka provides whole genome annotation and supports prokaryotic genomes. eggNOG-mapper is another fast annotation tool. 
+> MUMmerplot is mainly used for genome comparison and outputs pairwise alignment files. While Quast evaluates the assembled genome quality with or without a reference genome. Quast is applicable for comparisons between genomes as well and Outputs a evaluation report. (multiple formats possible such as .txt, .html, .pdf etc)
+4. Functional annotation: Prokka or eggNOG-mapper (Estimated run time, Prokka: < 5 min, eggNOG-mapper: 1 h) 
+> Prokka provides whole genome annotation and supports prokaryotic genomes. eggNOG-mapper is another fast annotation tool. Both tools outputs annotation file (multiple formats supported)
 6. Synteny comparison: BLAST
+> Outputs alignment scores and synteny information. 
 
 ### Differential expression and transcriptomics analysis:
 1. Trimmomatic (Estimated run time: 15 min per file)
-> A tool for trimming Illumina reads to enchance its quality. 
+> A tool for trimming Illumina reads to enchance its quality. Outputs read files, depending on single/paired end reads.
 2. Aligner: BWA (Estimated run time: 5 h)
-> For mapping divergent sequences against reference genome. 
-3. Differential expression: HTSeq (Estimated run time: 8h)
-> Tool for analysising high throughput sequencing data. 
+> For mapping divergent sequences against reference genome. Previously generated genome assembly will be used as reference. Outputs alignment score.
+3. Differential expression: HTSeq (Estimated run time: 8h) or DESeq2
+> Tool for analysising high throughput sequencing data. Outputs differential expression data. 
+
 
 ***
 
