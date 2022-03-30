@@ -30,9 +30,9 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 
 ## Planning
 In order to finnish the analysis in time, a major focal point will be analysis with lenghty run time, Canu, BWA and HTSeq. 
-* Genome assembly and annotation to be done before the 19th of April
-* Comparative genomics to be done before the 27th of April
-* RNA mapping to be done before 11th of May. 
+* Genome assembly and annotation to be done before the 20th of April
+* Comparative genomics to be done before the 28th of April
+* RNA mapping to be done before 12th of May. 
 
 ***
 
