@@ -1,5 +1,3 @@
-# Daily work day log
-
 ## 2022-03-29
 > Finnished working on the project plan, and created a script to create a _de novo_ genonme assembly using canu. 
 
