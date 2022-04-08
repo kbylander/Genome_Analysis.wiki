@@ -1,5 +1,5 @@
 # Project plan
-This project is aiming to create a de novo assembly and annotation of functional genes. Further exploration of the differential expression and transcriptomics of _Leptospirillum ferriphilum_ in two separate conditions will be performed if possible.
+This project is aiming to create a de novo assembly, annotation of functional genes and differential expression will be performed. Transcriptomics of _Leptospirillum ferriphilum_ in two separate conditions will be performed if possible.
 
 _L. ferriphilum_ is a common contender for bioleaching of low grade copper, often from Chalcopyrite. Which increases in importance since high grade ores are less prominent and more enviromental options are sought after (Wang et al. 2018). However methods to perform bioleaching are yet to be fully explored, due to, for example, lack of high quality genome assemblies of species of interest, such as _L. ferriphilum_ (Christel et al. 2017).
 
@@ -12,11 +12,11 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 ### Genome assembly:
 1. Genome assembler & read quality controll: Canu (Estimated run time: 11,5 h)
 > Assembler designed for long reads, has a process of three steps: correction, trimming and assembly. Outputs a fasta file. 
-3. Assembly evalutation: Performed on Quast or MUMmerplot. (Estimated run time: < 30 min)
+2. Assembly evalutation: Performed on Quast or MUMmerplot. (Estimated run time: < 30 min)
 > MUMmerplot is mainly used for genome comparison and outputs pairwise alignment files. While Quast evaluates the assembled genome quality with or without a reference genome. Quast is applicable for comparisons between genomes as well and Outputs a evaluation report. (multiple formats possible such as .txt, .html, .pdf etc)
-4. Functional annotation: Prokka or eggNOG-mapper (Estimated run time, Prokka: < 5 min, eggNOG-mapper: 1 h) 
+3. Functional annotation: Prokka or eggNOG-mapper (Estimated run time, Prokka: < 5 min, eggNOG-mapper: 1 h) 
 > Prokka provides whole genome annotation and supports prokaryotic genomes. eggNOG-mapper is another fast annotation tool. Both tools outputs annotation file (multiple formats supported)
-6. Synteny comparison: BLAST
+4. Synteny comparison: BLAST
 > Outputs alignment scores and synteny information. 
 
 ### Differential expression and transcriptomics analysis:
@@ -24,7 +24,8 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 > A tool for trimming Illumina reads to enchance its quality. Outputs read files, depending on single/paired end reads.
 2. Aligner: BWA (Estimated run time: 5 h)
 > For mapping divergent sequences against reference genome. Previously generated genome assembly will be used as reference. 
-3. Differential expression: HTSeq (Estimated run time: 8h) or DESeq2
+3. Counting reads per gene: HTSeq (Estimated run time: 8h)
+4. Expression Analysis: DESeq2
 > Tool for analysising high throughput sequencing data. Outputs differential expression data. 
 ***
 
@@ -40,6 +41,8 @@ In order to finnish the analysis in time, a major focal point will be analysis w
 I will use Github as file management and documentation, also utilising their project board to keep track of my progress. A folder system and important features in my Project organisation will be listed here:
 * Metadata will be stored using some spreadsheets tool (google sheets, excel etc.)
 * Raw data files will be stored in a separate folder and will not be manipulated. Data and code will be separated.
+* Raw data or results will not be uploaded to github.
+* Code files will be uploaded to Github.
 * Informative names will be applied to files and folders. 
 * README files describing codes used in the analysis on GitHub.
 * Wiki pages, discussing results on GitHub.
