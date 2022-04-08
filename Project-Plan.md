@@ -20,9 +20,11 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 > Outputs alignment scores and synteny information. 
 
 ### Differential expression and transcriptomics analysis:
-1. Preprocessing: Trimmomatic (Estimated run time: 15 min per file)
+1. Quality controll (pre-trimming): FASTQC
+2. Preprocessing: Trimmomatic (Estimated run time: 15 min per file)
 > A tool for trimming Illumina reads to enchance its quality. Outputs read files, depending on single/paired end reads.
-2. Aligner: BWA (Estimated run time: 5 h)
+2. 1. Quality controll (post-trimming): FASTQC
+3. Aligner: BWA (Estimated run time: 5 h)
 > For mapping divergent sequences against reference genome. Previously generated genome assembly will be used as reference. 
 3. Counting reads per gene: HTSeq (Estimated run time: 8h)
 4. Expression Analysis: DESeq2
