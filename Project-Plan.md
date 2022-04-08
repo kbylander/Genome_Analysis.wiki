@@ -28,7 +28,7 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (Christel et al. 2017), w
 > For mapping divergent sequences against reference genome. Previously generated genome assembly will be used as reference. 
 3. Counting reads per gene: HTSeq (Estimated run time: 8h)
 4. Expression Analysis: DESeq2
-> Tool for analysising high throughput sequencing data. Outputs differential expression data. 
+> Tool for analysising high throughput sequencing data. Outputs differential expression data. This is done in R.
 ***
 
 ## Planning
