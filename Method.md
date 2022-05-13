@@ -1,1 +1,1 @@
-## Genome de novo assembly and synteny comparison
+## de novo genome assembly and synteny comparison
