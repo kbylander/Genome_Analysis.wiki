@@ -18,7 +18,7 @@ Is a genome assembly quality evaluator (3). We apply Quast to the fasta file gen
 
 The statistics suggests a succesful assembly. NG50 size is the same as the contig, this is trivial since the sequence is one continuous contig. The contig length and reference length only diverge by 1.76% (100*(1-2564648/2610531)) and GC content by 0.20% (100*(1-54.08/54.19)). 
 
-The likeliness of the genome assembly being of high quality is affirmed further by this article (4) suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
+> The likeliness of the genome assembly being of high quality is affirmed further by this article (4) suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
 
 ### Prokka
 Whole genome annotation tool. 
