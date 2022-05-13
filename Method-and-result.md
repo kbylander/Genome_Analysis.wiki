@@ -16,11 +16,15 @@ Is a genome assembly evaluator. We apply Quast to the fasta file generated in th
 
 (Reference GC content = 54.19% note from article (1))
 
-The statistics suggests a succesful assembly. NG50 size is the same as the contig, this is trivial since the sequence is one continuous contig. The contig length and reference length only diverge by 1.76% (100*(1-2564648/2610531)) and GC content by 0.20% (100*(1-54.08/54.19)). The likeliness of the genome assembly being of high quality is affirmed further by this article (2, suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
+The statistics suggests a succesful assembly. NG50 size is the same as the contig, this is trivial since the sequence is one continuous contig. The contig length and reference length only diverge by 1.76% (100*(1-2564648/2610531)) and GC content by 0.20% (100*(1-54.08/54.19)). 
+
+The likeliness of the genome assembly being of high quality is affirmed further by this article (2) suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
+
 ### Prokka
 Whole genome annotation tool. 
 --addgenes --cpus 2 --kingdom Bacteria --species Leptospirillum_ferriphilum --strain DSM_14647T
 
 ### References
 (1) Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
+
 (2) Issotta F, Galleguillos PA, Moya-Beltrán A, Davis-Belmar CS, Rautenbach G, Covarrubias PC, Acosta M, Ossandon FJ, Contador Y, Holmes DS, Marín-Eliantonio S, Quatrini R, Demergasso C. 2016. Draft genome sequence of chloride-tolerant Leptospirillum ferriphilum Sp-Cl from industrial bioleaching operations in northern Chile. Standards in Genomic Sciences 11: 19.
