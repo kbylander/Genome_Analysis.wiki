@@ -1,8 +1,8 @@
 ## De novo genome assembly and synteny comparison
-The data in this project consists of long reads from a PacBio sequencer of Leptospirillum ferriphilum DSM 14647T as well as short reads, illumina, from two separate conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite. In the data set, there is also a reference genome from the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" (Christel et al. 2017) and already trimmed reads from the same source. 
+The data in this project consists of long reads from a PacBio sequencer of Leptospirillum ferriphilum DSM 14647T as well as short reads, illumina, from two separate conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite. In the data set, there is also a reference genome from the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" (Christel et al. 2017) and already trimmed reads from the same source (1). 
 
 ### Canu
-Canu is a genome assembler designed for long reads. It works in a 4 main steps: detection of overlapping regions applying hashing (MHAP), obtaining corrected sequence consencus, trim corrected sequences and lastly, generate a genome assembly from the trimmed sequences(1).
+Canu is a genome assembler designed for long reads. It works in a 4 main steps: detection of overlapping regions applying hashing (MHAP), obtaining corrected sequence consencus, trim corrected sequences and lastly, generate a genome assembly from the trimmed sequences(2).
 
 Here, canu is used on the long reads to obtain an assembled genome. Notable parameters are genomeSize=2.4m (given genome size in article, which is required by the assembler) -pacbio-raw (specifying input data). The output of canu contains several files, the most important in this project is the file containing the entire fasta sequences of the assembled genome. 
 
@@ -18,7 +18,7 @@ Is a genome assembly evaluator. We apply Quast to the fasta file generated in th
 
 The statistics suggests a succesful assembly. NG50 size is the same as the contig, this is trivial since the sequence is one continuous contig. The contig length and reference length only diverge by 1.76% (100*(1-2564648/2610531)) and GC content by 0.20% (100*(1-54.08/54.19)). 
 
-The likeliness of the genome assembly being of high quality is affirmed further by this article (2) suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
+The likeliness of the genome assembly being of high quality is affirmed further by this article (3) suggesting similar numbers for another strain of _Leptospirillum ferriphilum_ (genome size=2475669 and GC content = 54.41%).
 
 ### Prokka
 Whole genome annotation tool. 
@@ -27,4 +27,4 @@ Whole genome annotation tool.
 ### References
 (1) Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
 
-(2) Issotta F, Galleguillos PA, Moya-Beltrán A, Davis-Belmar CS, Rautenbach G, Covarrubias PC, Acosta M, Ossandon FJ, Contador Y, Holmes DS, Marín-Eliantonio S, Quatrini R, Demergasso C. 2016. Draft genome sequence of chloride-tolerant Leptospirillum ferriphilum Sp-Cl from industrial bioleaching operations in northern Chile. Standards in Genomic Sciences 11: 19.
+(3) Issotta F, Galleguillos PA, Moya-Beltrán A, Davis-Belmar CS, Rautenbach G, Covarrubias PC, Acosta M, Ossandon FJ, Contador Y, Holmes DS, Marín-Eliantonio S, Quatrini R, Demergasso C. 2016. Draft genome sequence of chloride-tolerant Leptospirillum ferriphilum Sp-Cl from industrial bioleaching operations in northern Chile. Standards in Genomic Sciences 11: 19.
