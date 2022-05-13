@@ -42,7 +42,7 @@ Noteworthy parameters are:
 The result is visualised using the artemis tool: act. Where two sequences are specified, these are the same as -query and -subject. In addition, the output blastfile is selected as well. 
 
 <img width="960" alt="2022-05-11 (1)" src="https://user-images.githubusercontent.com/98012682/168300520-99a328d2-05c5-42ca-8161-ff2bf5f91ff7.png">
-> __ Figure 1: Visualizing the synteny comparison in act, using the reference genome and the assembled genome.__
+> Figure 1: _Visualizing the synteny comparison in act, using the reference genome and the assembled genome._
 
 
 ### References
