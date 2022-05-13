@@ -45,6 +45,7 @@ The result is visualised using the artemis tool: act. Where two sequences are sp
 
 > Figure 1: Visualizing the synteny comparison in act, using the reference genome and the assembled genome.
 
+The result of the synteny shows two large blocks of inverted sequences, the blue color and some collinearity between the genomes, the red stripes (see figure 1). This reinforce the confidence in our result since, a large majority of the genome is align but inverted. 
 
 ### References
 (1) Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology 84: e02091-17.
