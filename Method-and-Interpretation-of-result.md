@@ -56,7 +56,7 @@ The result is visualised using the artemis tool: act. Where two sequences are sp
 The result of the synteny shows two large blocks of inverted sequences, the blue color and some collinearity between the genomes, the red stripes (see figure 1). This reinforce the confidence in our result since, a large majority of the genome is aligned but inverted. 
 
 ## Differential expression and mapping
-This part of the project will perform analysis on, firstly, the short reads, but also some data obtained in previous steps from the De novo genome assembly, genome annotation and synteny comparison.
+This part of the project will perform analysis on, firstly, the short reads, but also some data obtained in previous steps from the de novo genome assembly, genome annotation and synteny comparison.
 
 ### FastQC
 FastQC is an evaluation tool for various types of reads. In this project, short reads from the illumina sequencer will be quality checked using FastQC. 
