@@ -29,7 +29,8 @@ Notable set parameters are:
 - --species Leptospirillum_ferriphilum: Species of studied organism. 
 - --strain DSM_14647: Specifies strain of studied species. 
 
-Prokka tool resulted in 2625 detected CDS and gene: 2681 which are located in the .faa file. Many of these CDSs are hypothetical proteins. This does not necessarily mean that the CDSs are less reliable. 
+Prokka tool resulted in 2625 detected CDS and 2681 detected genes which are located in the .faa file. Many of these CDSs are hypothetical proteins. This does not necessarily mean that the CDSs are less reliable. Sequenced genes not mapped to a specific gene is named a hypothetical protein, thus a high quality gene sequences should still be considered a reliable result and future generated genes similar to that will also be named a hypothetical protein. However, all hypothetical proteins are not of high quality and should be trusted with caution. The reference article had 2541 detected genes, roughly genes 200 less than the result in this study. 
+
 
 
 ### References
