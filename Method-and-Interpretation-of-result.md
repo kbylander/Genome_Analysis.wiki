@@ -1,4 +1,4 @@
-## De novo genome assembly and synteny comparison
+## De novo genome assembly, genome annotation and synteny comparison
 The data in this project consists of long reads from a PacBio sequencer of Leptospirillum ferriphilum DSM 14647T as well as short reads, illumina, from two separate conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite. In the data set, there is also a reference genome from the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" (Christel et al. 2017) and already trimmed reads from the same source (1). 
 
 ### Canu
@@ -31,6 +31,18 @@ Notable set parameters are:
 
 Prokka tool resulted in 2625 detected CDS and 2681 detected genes which are located in the .faa file. Many of these CDSs are hypothetical proteins. This does not necessarily mean that the CDSs are less reliable. Sequenced genes not mapped to a specific gene is named a hypothetical protein, thus a high quality gene sequences should still be considered a reliable result and future generated genes similar to that will also be named a hypothetical protein. However, all hypothetical proteins are not of high quality and should be trusted with caution. The reference article had 2541 detected genes, roughly genes 200 less than the result in this study. 
 
+### BLASTn
+Blastn is a homology comparison through alignment with a reference genome, or against a database. In this project, BLASTn is applied to the generated genome assembly and ran against the reference article genome. 
+
+Noteworthy parameters are: 
+- -query: The genome assembly to be compared.  
+- -subject: Reference genome, which -query is compared with.
+- -outfmt 6: Specifies the output format. 
+
+The result is visualised using the artemis tool: act. Where two sequences are specified, these are the same as -query and -subject. In addition, the output blastfile is selected as well. 
+
+<img width="960" alt="2022-05-11 (1)" src="https://user-images.githubusercontent.com/98012682/168300520-99a328d2-05c5-42ca-8161-ff2bf5f91ff7.png">
+> _Figure 1: Visualizing the synteny comparison in act, using the reference genome and the assembled genome._  
 
 
 ### References
