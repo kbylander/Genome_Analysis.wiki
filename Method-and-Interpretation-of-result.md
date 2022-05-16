@@ -64,4 +64,17 @@ FastQC is an evaluation tool for various types of reads. In this project, short 
 Noteworthy parameters are: 
 - -f fastq: Specifies that the input files are in .fastq format. 
 
+### Trimmomatic
+In order to enchance read quality, or rather; remove and/or trim low quality reads. The trimmomatic tool was applied to the short paired end reads from the illumina sequencer. The are multiple options to ensure good trimming for the data in question. In this project, the same parameter values were applied as in the reference article (1). 
+
+Noteworthy parameters are:
+- PE: specifying paired end read data as input, paired end reads often result in higher quality since both ends of the fragments are sequenced. 
+- -phred33: Quality scores are converted to phred33
+- ILLUMINACLIP:TruSeq3-PE.fa:2:30:10: Trim the illumina specific adaptors. TruSeq3-PE is saved locally in a text file in the same directory as the trimmomatic.sh script. 2:30:10 indicates (seedMismatches: palindromeClipThreshold: simpleClipThreshold). Parameters specifies the requirements for a match between a read and the adapters. seedMismatches: Number of mismatches allowed for a full match. palindromeClipThreshold: In case of a paired end palindrome read alignment between two adapters, this is the accuracy threshold for the match. simpleClipThreshold: In case of a match between any adapters, this indicates the accuracy threshold.
+- LEADING:3: If the quality of the start of the read is below given threshold, the start is trimmed. 
+- TRAILING:3: If the quality of the end of the read is below given threshold, the start is trimmed. 
+- SLIDINGWINDOW:1:3: Applies a sliding window approach where if the average falls below a given average, the read is clipped. 1:3 signifies (window length: window quality)
+- MINLEN:40: If the read is below a given length, it is dropped. 
+- MAXINFO:40:0.5: Adaptive trimmer which balances read length and error rate to ensure quality of the read. 40:0.5 signifies (targetLength: strictness) where targetLength is the probable length of a read which allows for correct location assignment and strictness determines the importance of read length vs base quality on a scale (0-1); higher score   indicates a preference for base quality and a lower value, read length. 
+
 
