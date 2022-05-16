@@ -55,7 +55,7 @@ The result is visualised using the artemis tool: act. Where two sequences are sp
 
 The result of the synteny shows two large blocks of inverted sequences, the blue color and some collinearity between the genomes, the red stripes (see figure 1). This reinforce the confidence in our result since, a large majority of the genome is aligned but inverted. 
 
-## A conclusion can be made that this is in fact a genome belonging to Leptospirillum ferriphilum. ((Kolla upp))
+## A conclusion can be made that this is in fact a genome belonging to Leptospirillum ferriphilum given a correct identification in the reference article (1). ((Kolla upp))
 
 ## Differential expression and mapping
 This part of the project will perform analysis on, firstly, the RNA short reads, but also some data obtained in previous steps from the de novo genome assembly, genome annotation and synteny comparison.
@@ -99,4 +99,13 @@ Noteworthy parameters are:
 - mem: Specifies sequences length (aligning 70-1Mbp sequences)
 
 ### HTSeq-count - High-throughput sequence analysis in Python
-HTSeq is a tool count the number of reads per gene. This will give an insight to the  
+HTSeq-count is a tool for counting the number of reads per gene. This will give an insight to the gene expression within a sample or condition. 
+
+HTSeq-count requires aligned reads as well as a genomic features on which to count the reads against. In addition to this, the tool requires an index file of the .bam files, i.e. a .bai file for each .bam file. The index files are created by the samtools index tool. 
+
+Noteworthy parameters are;
+- -s no 
+- -t CDS 
+- -r pos: Signifies how the aligned sequncing reads are sorted. 
+- -i ID 
+- -f bam: format of allinged sequencing reads. 
