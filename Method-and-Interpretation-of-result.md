@@ -153,7 +153,6 @@ In this step, DESeq2 is used to compute the log2 fold change between the two con
 Let the ratio be desribed by (A/B) where A is one condition and B another. A negative value implies downregulation of sample A, compared to sample B and a positive value implies upregulation of sample A compared to sample B. However, it is unknown whether upregulation of say A depends on upregulation of A or downregulation of B, without further information of the expression of the given samples. This results in assumption regarding up- and down-regulation cannot be made, only that the expression is increased or decreased between the two condition.
 
 a negative value implies downregulation within the samples with chalcopyrite substrate and a positive value indicates upregulation within the chalcopyrite samples. 
-
 ![difexpcorr](https://user-images.githubusercontent.com/98012682/168611045-6c743b25-4f2b-4026-92f7-41c9896c9827.png)
 
 > Figure 6: Plot presents the differential expression plot between the two condition. In this case, values > 0 indicates an increase in expression for the culture with chalcopyrite as substrate and values < 0 instead indicates a decrease for the same culture. 
