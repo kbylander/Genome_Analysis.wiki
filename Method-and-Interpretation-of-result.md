@@ -70,7 +70,7 @@ In order to enchance read quality, or rather; remove and/or trim low quality rea
 Noteworthy parameters are:
 - PE: specifying paired end read data as input, paired end reads often result in higher quality since both ends of the fragments are sequenced.
  
-- -phred33: Quality scores are converted to phred33
+- -phred33: Quality scores of the FASTQ file are converted to base 33
 
 - ILLUMINACLIP:TruSeq3-PE.fa:2:30:10: Trim the illumina specific adaptors. TruSeq3-PE is saved locally in a text file in the same directory as the trimmomatic.sh script. 2:30:10 indicates (seedMismatches: palindromeClipThreshold: simpleClipThreshold). Parameters specifies the requirements for a match between a read and the adapters. seedMismatches: Number of mismatches allowed for a full match. palindromeClipThreshold: In case of a paired end palindrome read alignment between two adapters, this is the accuracy threshold for the match. simpleClipThreshold: In case of a match between any adapters, this indicates the accuracy threshold.
 
@@ -83,5 +83,9 @@ Noteworthy parameters are:
 - MINLEN:40: If the read is below a given length, it is dropped.
  
 - MAXINFO:40:0.5: Adaptive trimmer which balances read length and error rate to ensure quality of the read. 40:0.5 signifies (targetLength: strictness) where targetLength is the probable length of a read which allows for correct location assignment and strictness determines the importance of read length vs base quality on a scale (0-1); higher score   indicates a preference for base quality and a lower value, read length. 
+
+### FastQC - post trimming
+
+### BWA - Burrows-Wheeler Alignment Tool
 
 
