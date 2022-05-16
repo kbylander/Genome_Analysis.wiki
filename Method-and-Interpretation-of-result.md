@@ -71,6 +71,7 @@ FastQC is an evaluation tool for various types of reads. In this project, short 
 
 Noteworthy parameters are: 
 - -f fastq: Specifies that the input files are in .fastq format. 
+
 <img width="609" alt="33pretrim_qual" src="https://user-images.githubusercontent.com/98012682/168588895-2caceb1b-7f6e-4cb9-a839-a8c93dd69931.png">
 
 > Figure 2: Read quality pre-trimming of sample ERR2036633_1
@@ -78,6 +79,12 @@ Noteworthy parameters are:
 <img width="492" alt="33pretrim_length" src="https://user-images.githubusercontent.com/98012682/168589087-d08ad64f-616b-4b8d-8cee-0369b91ac79e.png">
 
 > Figure 3: Read length distribution pre-trimming of sample ERR2036633_1
+
+The figures above are examples of how all FastQC files look pre trimming. In figure 2 we see a dip in base quality for bases starting at the 104 bp position this dip increase for bases around positioned at the 124-125 bp. A similar decrease in quality is seen at the starting position of the read. 
+
+It can be concluded that read trimming should be performed to enchance the read quality, especially at the end of the reads since that where most of the errors occur. 
+
+As for figure 3, it can be observed that the length of the sequences are very similar, where a great majority are 126 bp long. This is most likely due to the selected illumina libray.
 
 ### Trimmomatic
 In order to enchance read quality, or rather; remove and/or trim low quality reads. The trimmomatic tool was applied to the short paired end reads from the illumina sequencer. The are multiple options to ensure good trimming for the data in question. In this project, the same parameter values were applied as in the reference article (1). 
@@ -109,6 +116,8 @@ Identical FastQC protocol were performed on the trimmed samples.
 <img width="484" alt="33posttrim_length" src="https://user-images.githubusercontent.com/98012682/168589490-2be66b5c-ab8a-4220-b595-03abfb3b6d1d.png">
 
 > Figure 5: > Figure 3: Read length distribution post-trimming of sample ERR2036633_1
+
+Comparing figure 2 and 4, a great improvement in read quality is observed
 
 ### BWA - Burrows-Wheeler Alignment Tool
 BWA is a tool for mapping RNA sequences against a reference genome. In this project, BWA is essential for assigning the RNA reads a gene on the previously assembled genome. Later, this will allow for counting reads per gene and further explore the differential expression between the two conditions. 
