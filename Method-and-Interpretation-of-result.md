@@ -115,9 +115,11 @@ Identical FastQC protocol were performed on the trimmed samples.
 
 <img width="484" alt="33posttrim_length" src="https://user-images.githubusercontent.com/98012682/168589490-2be66b5c-ab8a-4220-b595-03abfb3b6d1d.png">
 
-> Figure 5: > Figure 3: Read length distribution post-trimming of sample ERR2036633_1
+> Figure 5: Read length distribution post-trimming of sample ERR2036633_1
 
-Comparing figure 2 and 4, a great improvement in read quality is observed
+Comparing figure 2 and 4, a great improvement in read quality is observed. The previously noted quality dip in figure 2 is no longer present, however the low quality in the starting position is still observed. This can likely be traced back to the trimmomatic parameter: leading:3, where quality above 3 is accepted, and observing figure 4, the quality is well above that given threshold. 
+
+Interestingly, the distributions in figure 3 and figure 5 are different.  In figure 3, all sequences are between 125-127 bp whereas in figure 5, post trimming, no sequence is greater than 123 bp. This means all sequences have been trimmed to some capacity. 
 
 ### BWA - Burrows-Wheeler Alignment Tool
 BWA is a tool for mapping RNA sequences against a reference genome. In this project, BWA is essential for assigning the RNA reads a gene on the previously assembled genome. Later, this will allow for counting reads per gene and further explore the differential expression between the two conditions. 
@@ -143,6 +145,14 @@ Noteworthy parameters are;
  
 - -i ID: Use feature ID and not gene_id. 
 
-- -f bam: format of allinged sequencing reads. 
+- -f bam: format of aligned sequencing reads. 
 
 ### DESeq2 - Differential analysis
+In this step, DESeq2 is used to compute the log2 fold change between the two conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite as substrate. Log2 fold change is the log2 ratio of a transcripts expression. 
+
+Let the ratio be desribed by (A/B) where A is one condition and B another. A negative value implies downregulation of sample A, compared to sample B and a positive value implies upregulation of sample A compared to sample B. However, it is unknown whether upregulation of say A depends on upregulation of A or downregulation of B, without further information of the expression of the given samples. 
+
+a negative value implies downregulation within the samples with chalcopyrite substrate and a positive value indicates upregulation within the chalcopyrite samples. 
+![difexp](https://user-images.githubusercontent.com/98012682/168599561-d3cae125-034b-476b-97c0-f633e909f279.png)
+
+
