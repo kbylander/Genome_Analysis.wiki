@@ -154,6 +154,6 @@ Let the ratio be desribed by (A/B) where A is one condition and B another. A neg
 
 a negative value implies downregulation within the samples with chalcopyrite substrate and a positive value indicates upregulation within the chalcopyrite samples. 
 
-![difexp](https://user-images.githubusercontent.com/98012682/168599561-d3cae125-034b-476b-97c0-f633e909f279.png)
+![difexpcorr](https://user-images.githubusercontent.com/98012682/168611045-6c743b25-4f2b-4026-92f7-41c9896c9827.png)
 
 > Figure 6: Plot presents the differential expression plot between the two condition. In this case, values > 0 indicates an increase in expression for the culture with chalcopyrite as substrate and values < 0 instead indicates a decrease for the same culture. 
