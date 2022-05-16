@@ -10,6 +10,7 @@ Canu is a genome assembler designed for long reads. It works in a 4 main steps: 
 Here, canu is used on the long reads to obtain an assembled genome. 
 Notable parameters are:
 - genomeSize=2.4m: given genome size in article, which is required by the assembler
+
 - -pacbio-raw: specifying input data. 
 
 The output of canu contains several files, the most important in this project is the file containing the entire fasta sequences of the assembled genome. 
@@ -33,8 +34,11 @@ Whole genome annotation tool.
 
 Notable set parameters are:
 - --addgenes: add gene name annotation for each CDS. 
+
 - --kingdom Bacteria: Specifies that our species of interest is of the bacterial kingdom. 
+
 - --species Leptospirillum_ferriphilum: Species of studied organism. 
+
 - --strain DSM_14647: Specifies strain of studied species. 
 
 Prokka tool resulted in 2625 detected CDS and 2681 detected genes which are located in the .faa file. Many of these CDSs are hypothetical proteins. This does not necessarily mean that the CDSs are less reliable. Sequenced genes not mapped to a specific gene is named a hypothetical protein, thus a high quality gene sequences should still be considered a reliable result and future generated genes similar to that will also be named a hypothetical protein. However, all hypothetical proteins are not of high quality and should be trusted with caution. The reference article had 2541 detected genes, roughly genes 200 less than the result in this study. 
@@ -44,7 +48,9 @@ Blastn is a homology comparison through alignment with a reference genome, or ag
 
 Noteworthy parameters are: 
 - -query: The genome assembly to be compared.  
+
 - -subject: Reference genome, which -query is compared with.
+
 - -outfmt 6: Specifies the output format. 
 
 The result is visualised using the artemis tool: act. Where two sequences are specified, these are the same as -query and -subject. In addition, the output blastfile is selected as well. 
@@ -104,8 +110,14 @@ HTSeq-count is a tool for counting the number of reads per gene. This will give 
 HTSeq-count requires aligned reads as well as a genomic features on which to count the reads against. In addition to this, the tool requires an index file of the .bam files, i.e. a .bai file for each .bam file. The index files are created by the samtools index tool. 
 
 Noteworthy parameters are;
-- -s no 
-- -t CDS 
-- -r pos: Signifies how the aligned sequncing reads are sorted. 
-- -i ID 
+- -s no: Specifies that the mapping to a feature is valid, discarding whether the strand is reversed or not. 
+
+- -t CDS: Specifies the feature type, in this case
+
+- -r pos: Signifies how the aligned sequncing reads are sorted.
+ 
+- -i ID: Use feature ID and not gene_id. 
+
 - -f bam: format of allinged sequencing reads. 
+
+### DESeq2 - Differential analysis
