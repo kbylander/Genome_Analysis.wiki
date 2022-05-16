@@ -150,9 +150,10 @@ Noteworthy parameters are;
 ### DESeq2 - Differential analysis
 In this step, DESeq2 is used to compute the log2 fold change between the two conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite as substrate. Log2 fold change is the log2 ratio of a transcripts expression. 
 
-Let the ratio be desribed by (A/B) where A is one condition and B another. A negative value implies downregulation of sample A, compared to sample B and a positive value implies upregulation of sample A compared to sample B. However, it is unknown whether upregulation of say A depends on upregulation of A or downregulation of B, without further information of the expression of the given samples. 
+Let the ratio be desribed by (A/B) where A is one condition and B another. A negative value implies downregulation of sample A, compared to sample B and a positive value implies upregulation of sample A compared to sample B. However, it is unknown whether upregulation of say A depends on upregulation of A or downregulation of B, without further information of the expression of the given samples. This results in assumption regarding up- and down-regulation cannot be made, only that the expression is increased or decreased between the two condition.
 
 a negative value implies downregulation within the samples with chalcopyrite substrate and a positive value indicates upregulation within the chalcopyrite samples. 
+
 ![difexp](https://user-images.githubusercontent.com/98012682/168599561-d3cae125-034b-476b-97c0-f633e909f279.png)
 
-
+> Figure 6: Plot presents the differential expression plot between the two condition. In this case, values > 0 indicates an increase in expression for the culture with chalcopyrite as substrate and values < 0 instead indicates a decrease for the same culture. 
