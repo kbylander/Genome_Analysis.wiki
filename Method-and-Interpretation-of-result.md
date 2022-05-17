@@ -163,4 +163,6 @@ a negative value implies downregulation within the samples with chalcopyrite sub
 
 > Figure 6: Plot presents the differential expression plot between the two condition. Values > 0 indicates an increase in expression for the culture with chalcopyrite as substrate and values < 0 instead indicates a decrease for the same culture. The color of the dots represent a statstically insignificant result (grey) or a statistically significant result (blue) with regards to their given p-value. 
 
-In figure 6, the expression profile between the two conditions are distinct, displaying both increases and decreases of proteins levels between the conditions. 
+In figure 6, the expression profile between the two conditions are distinct, displaying both increases and decreases of proteins levels between the conditions. However given figure 6, conclusions regarding what genes that differ in expression cannot be made, only that there are numerous genes with an increase/decrease in expression levels depending on the substrate in the sample. 
+
+Concerning the distribution of grey and blue colors in figure 6; an increase in the number of statistically insignificant dots is observed is seen for mean of normalized counts < 100 and an increase in statistically significant instances for mean of normalized counts > 100. The reason for this is given by the nature of p-values. Since the normalised number of counts is low on the left side of the plot, a great difference in number of counts is required for the result to be of statistical significance. 
