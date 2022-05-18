@@ -1,5 +1,5 @@
 ## General information
-The data in this project consists of long reads from a PacBio sequencer of Leptospirillum ferriphilum DSM 14647T as well as short reads, illumina, from two separate conditions: continuous culture with ferrous as substrate and bioleaching cultures with chalcopyrite. In the data set, there is also a reference genome from the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" (1) and already trimmed reads from the same source (1). 
+The data in this project consists of long reads from a PacBio sequencer of Leptospirillum ferriphilum DSM 14647T as well as short reads, illumina, from two separate conditions: continuous culture with ferrous iron as substrate and bioleaching cultures with chalcopyrite. In the data set, there is also a reference genome from the article "Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT" (1) and already trimmed reads from the same source (1). 
 
 ## De novo genome assembly, genome annotation and synteny comparison
 This part of the project will perform analysis on the long reads. 
@@ -168,6 +168,7 @@ a negative value implies down regulation within the samples with chalcopyrite su
 
 > Figure 6: Plot presents the differential expression plot between the two condition. Values > 0 indicates an increase in expression for the culture with chalcopyrite as substrate and values < 0 instead indicates a decrease for the same culture. The color of the dots represent a statstically insignificant result (grey) or a statistically significant result (blue) with regards to their given p-value. 
 
-In figure 6, the expression profile between the two conditions are distinct, displaying both increases and decreases of protein levels between the conditions. However given figure 6, conclusions regarding what genes that differ in expression cannot be made, only that there are numerous genes with an increase/decrease in expression levels depending on the substrate in the sample. 
+In figure 6, the expression profile between the two conditions are distinct, displaying both increases and decreases of protein levels between the conditions. Hence, we can conclude that L. ferriphilum do adapt its expression profile depending on the avaliable substrate. 
+However given figure 6, conclusions regarding what genes that differ in expression cannot be made, only that there are numerous genes with an increase/decrease in expression levels depending on the substrate in the sample. 
 
 Concerning the distribution of grey and blue colors in figure 6; an increase in the number of statistically insignificant dots is observed for mean of normalized counts < 100 and an increase in statistically significant instances for mean of normalized counts > 100. The reason for this is given by the nature of p-values. Since the normalised number of counts is low on the left side of the plot, a great difference in number of counts is required for the result to be of statistical significance. 
