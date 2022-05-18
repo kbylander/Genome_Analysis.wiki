@@ -23,11 +23,11 @@ Oxidizing Model Species _Leptospirillum ferriphilumT_" (1), where the genome ass
 1. Quality controll (pre-trimming): FASTQC
 2. Preprocessing: Trimmomatic (Estimated run time: 15 min per file)
 > A tool for trimming Illumina reads to enchance its quality. Outputs read files, depending on single/paired end reads.
-2. 1. Quality controll (post-trimming): FASTQC
-3. Aligner: BWA (Estimated run time: 5 h)
+3.  Quality controll (post-trimming): FASTQC
+4. Aligner: BWA (Estimated run time: 5 h)
 > For mapping divergent sequences against reference genome. Previously generated genome assembly will be used as reference. 
-3. Counting reads per gene: HTSeq (Estimated run time: 8h)
-4. Expression Analysis: DESeq2
+5. Counting reads per gene: HTSeq (Estimated run time: 8h)
+6. Expression Analysis: DESeq2
 > Tool for analysising high throughput sequencing data. Outputs differential expression data. This is done in R.
 ***
 
